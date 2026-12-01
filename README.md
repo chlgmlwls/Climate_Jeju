@@ -3,7 +3,7 @@
 MATLAB code and data for:
 
 > **Heejin Choi, Chang Hyeong Lee.** The impact of climate change on ecology of tick associated with tick-borne diseases. *PLoS Computational Biology* 21(4): e1012903 (2025).
-> https://doi.org/10.1371/journal.pcbi.1012903 <!-- DOI 확인 필요 -->
+> https://doi.org/10.1371/journal.pcbi.1012903
 
 ## Overview
 
@@ -16,7 +16,7 @@ This repository models the population dynamics of *Haemaphysalis longicornis* (t
 - **Sensitivity analysis**: identifies the parameters that drive tick abundance.
 - **SFTS cases and cost**: a stochastic simulation (1,000 iterations) estimates SFTS patients and medical and productivity costs.
 <img width="1199" height="784" alt="journal pcbi 1012903 g002" src="https://github.com/user-attachments/assets/323e42c2-fd2e-48ef-9144-7d041ddaab79" />
-
+*Schematic diagram of the model (Choi & Lee, PLoS Comput Biol 2025, Fig. 2)*
 
 ## Repository structure
 
@@ -47,10 +47,10 @@ The analysis runs through the main scripts in this order (from the `code/` folde
 |---|---|---|
 | 1 | `Run1_load_data.m` | `data_*.mat` files used by later steps |
 | 2 | `Run2_plot_Figure1.m` | Figure 1 |
-| 3 | `Run3_paramter_fitting.m` | fitted parameters <Figure 3> |
-| 4 | `Run4_predict_SSP_scenarios.m` | climate projections <Figure 5> |
-| 5 | `Run5_sensitivity_analysis.m` | sensitivity analysis <Figure 6> |
-| 6 | `Run6_predict_cost_with_SFTS.m` | SFTS cases and cost <Figure 9> |
+| 3 | `Run3_paramter_fitting.m` | fitted parameters Figure 3 |
+| 4 | `Run4_predict_SSP_scenarios.m` | climate projections Figure 5 |
+| 5 | `Run5_sensitivity_analysis.m` | sensitivity analysis Figure 6 |
+| 6 | `Run6_predict_cost_with_SFTS.m` | SFTS cases and cost Figure 9 |
 
 ## Data
 
