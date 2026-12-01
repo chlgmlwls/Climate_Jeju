@@ -1,3 +1,4 @@
+<img width="1199" height="784" alt="journal pcbi 1012903 g002" src="https://github.com/user-attachments/assets/748a5444-6757-462f-b88a-6340f70bb5f8" />
 # The impact of climate change on ecology of tick associated with tick-borne diseases
 
 MATLAB code and data for:
@@ -15,8 +16,8 @@ This repository models the population dynamics of *Haemaphysalis longicornis* (t
 - **Control measures**: the timing and intensity of acaricide application are compared across scenarios.
 - **Sensitivity analysis**: identifies the parameters that drive tick abundance.
 - **SFTS cases and cost**: a stochastic simulation (1,000 iterations) estimates SFTS patients and medical and productivity costs.
+<img width="1199" height="784" alt="journal pcbi 1012903 g002" src="https://github.com/user-attachments/assets/323e42c2-fd2e-48ef-9144-7d041ddaab79" />
 
-<!-- 논문 Figure 1장 넣기 권장: ![model](figures/model_diagram.png) -->
 
 ## Repository structure
 
