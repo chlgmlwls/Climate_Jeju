@@ -1,4 +1,3 @@
-<img width="1199" height="784" alt="journal pcbi 1012903 g002" src="https://github.com/user-attachments/assets/748a5444-6757-462f-b88a-6340f70bb5f8" />
 # The impact of climate change on ecology of tick associated with tick-borne diseases
 
 MATLAB code and data for:
