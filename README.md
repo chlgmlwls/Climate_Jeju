@@ -26,7 +26,6 @@ code/
   Run2_plot_Figure1.m              # Figure 1: tick and SFTS data
   Run3_paramter_fitting.m          # fit model parameters to data
   Run4_predict_SSP_scenarios.m     # projections under SSP scenarios
-  Run4_predict_SSP_scenarios2.m    # <설명 기입: Run4와의 차이>
   Run5_sensitivity_analysis.m      # sensitivity analysis
   Run6_predict_cost_with_SFTS.m    # SFTS cases and economic cost
   sub_*.m                          # model equations and helper functions
@@ -48,10 +47,10 @@ The analysis runs through the main scripts in this order (from the `code/` folde
 |---|---|---|
 | 1 | `Run1_load_data.m` | `data_*.mat` files used by later steps |
 | 2 | `Run2_plot_Figure1.m` | Figure 1 |
-| 3 | `Run3_paramter_fitting.m` | fitted parameters <Figure 번호 기입> |
-| 4 | `Run4_predict_SSP_scenarios.m` | climate projections <Figure 번호 기입> |
-| 5 | `Run5_sensitivity_analysis.m` | sensitivity analysis <Figure 번호 기입> |
-| 6 | `Run6_predict_cost_with_SFTS.m` | SFTS cases and cost <Figure 번호 기입> |
+| 3 | `Run3_paramter_fitting.m` | fitted parameters <Figure 3> |
+| 4 | `Run4_predict_SSP_scenarios.m` | climate projections <Figure 5> |
+| 5 | `Run5_sensitivity_analysis.m` | sensitivity analysis <Figure 6> |
+| 6 | `Run6_predict_cost_with_SFTS.m` | SFTS cases and cost <Figure 9> |
 
 ## Data
 
